@@ -1,1 +1,12 @@
-# image-dimension-inspector
+# Image Dimension Inspector
+
+A simple tool for checking image dimensions.
+
+## Features
+- Select an image
+- View image width
+- View image height
+- Display image information
+
+## Purpose
+To help users inspect image properties.
