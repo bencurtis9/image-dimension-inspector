@@ -10,3 +10,5 @@ A simple tool for checking image dimensions.
 
 ## Purpose
 To help users inspect image properties.
+## Usage
+Select an image to inspect its width, height, and basic dimensions.
