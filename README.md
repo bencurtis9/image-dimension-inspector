@@ -12,3 +12,5 @@ A simple tool for checking image dimensions.
 To help users inspect image properties.
 ## Usage
 Select an image to inspect its width, height, and basic dimensions.
+## Example
+Compare the local time in London and Dhaka.
