@@ -16,3 +16,6 @@ Select an image to inspect its width, height, and basic dimensions.
 Compare the local time in London and Dhaka.
 ## Project Goals
 Make image dimension inspection quick and simple.
+## Key Benefits
+- Quick image inspection
+- Clear dimension information
