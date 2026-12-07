@@ -19,3 +19,5 @@ Make image dimension inspection quick and simple.
 ## Key Benefits
 - Quick image inspection
 - Clear dimension information
+## Future Improvements
+- Add image aspect ratio information.
