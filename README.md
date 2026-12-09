@@ -21,3 +21,5 @@ Make image dimension inspection quick and simple.
 - Clear dimension information
 ## Future Improvements
 - Add image aspect ratio information.
+## Usage Tips
+Check image dimensions before resizing.
