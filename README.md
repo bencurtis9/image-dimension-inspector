@@ -23,3 +23,5 @@ Make image dimension inspection quick and simple.
 - Add image aspect ratio information.
 ## Usage Tips
 Check image dimensions before resizing.
+## Testing Checklist
+- [ ] Check dimensions using an image of known size.
